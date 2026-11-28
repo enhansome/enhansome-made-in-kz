@@ -43,7 +43,7 @@
             "open_issues": 21,
             "owner": "higgsfield-ai",
             "repo": "higgsfield",
-            "stars": 6394,
+            "stars": 6399,
             "topics": [
               "cluster-management",
               "deep-learning",
@@ -74,7 +74,7 @@
             "open_issues": 12,
             "owner": "irbis-sh",
             "repo": "zen-desktop",
-            "stars": 4463,
+            "stars": 4532,
             "topics": [
               "ad-block",
               "ad-blocker",
@@ -112,7 +112,7 @@
             "id": 76951323,
             "language": "C++",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T12:59:43Z",
+            "last_commit": "2026-11-28T14:24:30Z",
             "open_issues": 24,
             "owner": "fnc12",
             "repo": "sqlite_orm",
@@ -623,7 +623,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:52.122Z",
+    "last_updated": "2026-11-28T19:10:00.061Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇰🇿 😎  Awesome open source projects made in Kazakhstan",
