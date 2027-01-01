@@ -16,10 +16,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-08-27T12:54:52Z",
-            "open_issues": 16,
+            "open_issues": 17,
             "owner": "zhanymkanov",
             "repo": "fastapi-best-practices",
-            "stars": 18369,
+            "stars": 18445,
             "topics": [
               "best-practices",
               "fastapi"
@@ -43,7 +43,7 @@
             "open_issues": 21,
             "owner": "higgsfield-ai",
             "repo": "higgsfield",
-            "stars": 6412,
+            "stars": 6509,
             "topics": [
               "cluster-management",
               "deep-learning",
@@ -70,11 +70,11 @@
             "id": 646089579,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:55:41Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-30T10:51:21Z",
+            "open_issues": 11,
             "owner": "irbis-sh",
             "repo": "zen-desktop",
-            "stars": 4584,
+            "stars": 4717,
             "topics": [
               "ad-block",
               "ad-blocker",
@@ -112,11 +112,11 @@
             "id": 76951323,
             "language": "C++",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T11:24:13Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-24T12:57:32Z",
+            "open_issues": 27,
             "owner": "fnc12",
             "repo": "sqlite_orm",
-            "stars": 2702,
+            "stars": 2707,
             "topics": [
               "cplusplus",
               "cplusplus-14",
@@ -147,10 +147,10 @@
             "language": "Shell",
             "license": "CC0-1.0",
             "last_commit": "2026-01-19T11:34:43Z",
-            "open_issues": 5,
+            "open_issues": 7,
             "owner": "aitemr",
             "repo": "awesome-git-hooks",
-            "stars": 988,
+            "stars": 989,
             "topics": [
               "awesome",
               "awesome-list",
@@ -176,7 +176,7 @@
             "open_issues": 0,
             "owner": "ADJA",
             "repo": "algos",
-            "stars": 731,
+            "stars": 732,
             "topics": [
               "acm-icpc",
               "acm-icpc-handbook",
@@ -202,7 +202,7 @@
             "open_issues": 14,
             "owner": "onl1ner",
             "repo": "TabBar",
-            "stars": 468,
+            "stars": 469,
             "topics": [
               "bar",
               "custom-tab-bar",
@@ -292,7 +292,7 @@
             "open_issues": 8,
             "owner": "ncanode-kz",
             "repo": "NCANode",
-            "stars": 328,
+            "stars": 330,
             "topics": [
               "api",
               "crl",
@@ -475,7 +475,7 @@
             "open_issues": 0,
             "owner": "iboughtbed",
             "repo": "ai-podcast",
-            "stars": 98,
+            "stars": 97,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:45.353Z"
@@ -623,7 +623,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:30:55.756Z",
+    "last_updated": "2027-01-01T19:15:58.170Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇰🇿 😎  Awesome open source projects made in Kazakhstan",
